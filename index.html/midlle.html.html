@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Clothing Brand</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      padding: 0;
+      margin: 0;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background-color: #111;
+      padding: 15px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar h1 {
+      font-size: 1.4rem;
+      font-weight: bold;
+    }
+
+    .menu-toggle {
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      background-color: #222;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      width: 100%;
+      text-align: center;
+    }
+
+    .nav-links a {
+      padding: 12px;
+      color: white;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background: #444;
+    }
+
+    .nav-active {
+      display: flex;
+    }
+
+    /* Product Grid */
+    .product-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 15px;
+    }
+
+    .product-card {
+      width: 100%;
+      max-width: 340px;
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      margin: 10px;
+      transition: transform 0.3s ease;
+      position: relative;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product-info h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      margin-bottom: 10px;
+    }
+
+    .sale-price {
+      color: #e63946;
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin-right: 8px;
+    }
+
+    .original-price {
+      text-decoration: line-through;
+      color: #777;
+      font-size: 0.95rem;
+    }
+
+    .selectors {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .size-select,
+    .color-select {
+      flex: 1;
+      padding: 4px 6px;
+      font-size: 0.85rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .rating {
+      font-size: 1rem;
+      color: #f39c12;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #e63946;
+      color: white;
+      font-size: 0.75rem;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    /* Media Query */
+    @media (min-width: 600px) {
+      .product-card {
+        flex: 0 0 calc(50% - 20px);
+      }
+
+      .nav-links {
+        position: absolute;
+        width: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <div class="navbar">
+    <h1>UNDERRARED</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="REQUEST.HTML">Cart</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+ </style>
+</head>
+<body>
+  <div class="navbar">
+    <h1>My Clothing Brand</h1>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <div class="products">
+    <div class="product">
+      <img src="N1.png" alt="T-shirt 1">
+      <div class="price">R120.00 <span class="sale-price">R150.00</span></div>
+      <button class="add-to-cart" onclick="addToCart('Classic Tee', 120.00, 'N1.png')">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="N2.png" alt="T-shirt 2">
+      <div class="price">R100.00 <span class="sale-price">R130.00</span></div>
+      <button class="add-to-cart" onclick="addToCart('Minimalist Fit', 100.00, 'N2.png')">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="N3.png" alt="T-shirt 3">
+      <div class="price">R90.00 <span class="sale-price">R110.00</span></div>
+      <button class="add-to-cart" onclick="addToCart('Urban Style', 90.00, 'N3.png')">Add to Cart</button>
+       <div class="selectors">
+          <select class="size-select">
+            <option>Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select class="color-select">
+            <option>Color</option>
+            <option>Black</option>
+            <option>Red</option>
+          </select>
+        </div>
+        <div class="rating">⭐⭐⭐☆☆</div>
+    </div>
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="price">R140.00 <span class="sale-price">R170.00</span></div>
+      <button class="add-to-cart" onclick="addToCart('Street Vibes', 140.00, 'N4.png')">Add to Cart</button>
+      <div class="rating">⭐⭐⭐☆☆</div>
+    </div>
+    <div class="rating">⭐⭐⭐☆☆</div>
+  </div>
+
+  <script>
+    function addToCart(name, price, image) {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+      const item = cart.find(product => product.name === name);
+      if (item) {
+        item.quantity += 1;
+      } else {
+        cart.push({
+          name: name,
+          price: price,
+          image: image,
+          quantity: 1
+        });
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(`${name} added to cart`);
+    }
+  </script>
+</body>
+</html>

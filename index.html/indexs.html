@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Add this inside your <head> section for the icon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Example Navigation Bar with WhatsApp Icon -->
+<nav style="background:#222; padding:10px; display:flex; justify-content:space-between; align-items:center;">
+    <div style="color:white; font-size:20px; font-weight:bold;">
+        PRESS THIS WHATSAPP ICON TO PROCCED YOUR ORDER ON WHATSAPP
+    </div>
+    <div>
+        <a href="https://wa.me/27661820141?text=Hello%20I%20am%20interested%20in%20your%20products" 
+           target="_blank" 
+           style="color:#25D366; font-size:24px; text-decoration:none;">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+</nav>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clothing Brand - Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    .navbar {
+      background-color: #111;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+
+    .navbar h1 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .menu {
+      display: flex;
+      gap: 15px;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .product {
+      background-color: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .price {
+      font-size: 1rem;
+      color: #333;
+      margin-top: 5px;
+    }
+
+    .sale-price {
+      text-decoration: line-through;
+      color: #999;
+      font-size: 0.85rem;
+    }
+
+    .add-to-cart {
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      border: none;
+      background: #111;
+      color: #fff;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    .selectors {
+      margin-top: 10px;
+    }
+
+    select {
+      padding: 5px;
+      font-size: 0.8rem;
+      margin: 4px;
+    }
+
+    .badge {
+      background: red;
+      color: white;
+      font-size: 0.75rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-top: 5px;
+    }
+
+    .rating {
+      font-size: 0.85rem;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <h1>UNDR COLLECTION</h1>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="REQUEST.HTML">Cart</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <div class="products">
+    <!-- Product 1 -->
+    <div class="product">
+      <img src="N1.png" alt="T-shirt 1">
+      <div class="price">fancy n R120.00 <span class="sale-price">R150.00</span></div>
+      <div class="selectors">
+        <select id="size1">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+        </select>
+        <select id="color1">
+          <option>Color</option>
+          <option>Black</option>
+          <option>White</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('fancy n', 120.00, 'N1.png', 'size1', 'color1')">ORDER NOW</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+      <img src="N2.png" alt="T-shirt 2">
+      <div class="badge">30% OFF</div>
+      <div class="price">minimalist R100.00 <span class="sale-price">R130.00</span></div>
+      <div class="selectors">
+        <select id="size2">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+        </select>
+        <select id="color2">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Red</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Minimalist Fit', 100.00, 'N2.png', 'size2', 'color2')">ORDER NOW</button>
+      <div class="rating">⭐⭐⭐☆☆</div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="N3.png" alt="T-shirt 3">
+      <div class="badge">30% OFF</div>
+      <div class="price">urban style R90.00 <span class="sale-price">R110.00</span></div>
+      <div class="selectors">
+        <select id="size3">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+        </select>
+        <select id="color3">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Red</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Urban Style', 90.00, 'N3.png', 'size3', 'color3')">ORDER NOW</button>
+      <div class="rating">⭐⭐☆☆☆</div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="N3.png" alt="T-shirt 3">
+      <div class="badge">30% OFF</div>
+      <div class="price">urban style R90.00 <span class="sale-price">R110.00</span></div>
+      <div class="selectors">
+        <select id="size3">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+        </select>
+        <select id="color3">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Red</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Urban Style', 90.00, 'N3.png', 'size3', 'color3')">ORDER NOW</button>
+      <div class="rating">⭐☆☆☆☆</div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="N3.png" alt="T-shirt 3">
+      <div class="badge">30% OFF</div>
+      <div class="price">urban style R90.00 <span class="sale-price">R110.00</span></div>
+      <div class="selectors">
+        <select id="size3">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+        </select>
+        <select id="color3">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Red</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Urban Style', 90.00, 'N3.png', 'size3', 'color3')">ORDER NOW</button>
+      <div class="rating">⭐⭐☆☆☆</div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="badge">30% OFF</div>
+      <div class="price">street vibes R299.00 <span class="sale-price">R430.00</span></div>
+      <div class="selectors">
+        <select id="size4">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <select id="color4">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Brown</option>
+          <option>Blue</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Street Vibes', 140.00, 'N4.png', 'size4', 'color4')">ORDER NOW</button>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+    </div>
+  </div>
+
+
+  <!-- Product 4 -->
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="badge">30% OFF</div>
+      <div class="price">street vibes R299.00 <span class="sale-price">R430.00</span></div>
+      <div class="selectors">
+        <select id="size4">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <select id="color4">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Brown</option>
+          <option>Blue</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Street Vibes', 140.00, 'N4.png', 'size4', 'color4')">ORDER NOW</button>
+      <div class="rating">⭐⭐⭐⭐☆</div>
+    </div>
+  </div>
+
+  <!-- Product 4 -->
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="badge">30% OFF</div>
+      <div class="price">street vibes R299.00 <span class="sale-price">R430.00</span></div>
+      <div class="selectors">
+        <select id="size4">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <select id="color4">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Brown</option>
+          <option>Blue</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Street Vibes', 140.00, 'N4.png', 'size4', 'color4')">ORDER NOW</button>
+      <div class="rating">⭐⭐⭐☆☆</div>
+    </div>
+  </div>
+  <!-- Product 4 -->
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="badge">30% OFF</div>
+      <div class="price">street vibes R299.00 <span class="sale-price">R430.00</span></div>
+      <div class="selectors">
+        <select id="size4">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <select id="color4">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Brown</option>
+          <option>Blue</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Street Vibes', 140.00, 'N4.png', 'size4', 'color4')">ORDER NOW</button>
+      <div class="rating">⭐☆☆☆☆</div>
+    </div>
+  </div>
+
+  <!-- Product 4 -->
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="badge">30% OFF</div>
+      <div class="price">street vibes R299.00 <span class="sale-price">R430.00</span></div>
+      <div class="selectors">
+        <select id="size4">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <select id="color4">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Brown</option>
+          <option>Blue</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Street Vibes', 140.00, 'N4.png', 'size4', 'color4')">ORDER NOW</button>
+      <div class="rating">⭐⭐☆☆☆</div>
+    </div>
+  </div>
+  <!-- Product 4 -->
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="badge">30% OFF</div>
+      <div class="price">street vibes R299.00 <span class="sale-price">R430.00</span></div>
+      <div class="selectors">
+        <select id="size4">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <select id="color4">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Brown</option>
+          <option>Blue</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Street Vibes', 140.00, 'N4.png', 'size4', 'color4')">ORDER NOW</button>
+      <div class="rating">⭐⭐☆☆☆</div>
+    </div>
+  </div>
+  <!-- Product 4 -->
+    <div class="product">
+      <img src="N4.png" alt="T-shirt 4">
+      <div class="badge">30% OFF</div>
+      <div class="price">street vibes R299.00 <span class="sale-price">R430.00</span></div>
+      <div class="selectors">
+        <select id="size4">
+          <option>Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <select id="color4">
+          <option>Color</option>
+          <option>Black</option>
+          <option>Brown</option>
+          <option>Blue</option>
+        </select>
+      </div>
+      <button class="add-to-cart" onclick="orderNow('Street Vibes', 140.00, 'N4.png', 'size4', 'color4')">ORDER NOW</button>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+    </div>
+  </div>
+  
+  
+
+  <script>
+    function orderNow(name, price, image, sizeId, colorId) {
+      const size = document.getElementById(sizeId).value;
+      const color = document.getElementById(colorId).value;
+
+      if (size === "Size" || color === "Color") {
+        alert("PROCEED ON WHATSAPP.");
+        return;
+      }
+
+      const message = `Hello, I'm interested in ordering:\n\n*${name}*\nPrice: R${price.toFixed(2)}\nSize: ${size}\nColor: ${color}\nImage: ${window.location.origin}/${image}`;
+      const whatsappNumber = "27661820141"; // Replace with your full WhatsApp number without '+' (e.g., 27 for SA)
+      const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(whatsappURL, '_blank');
+    }
+  </script>
+</body>
+</html>
+

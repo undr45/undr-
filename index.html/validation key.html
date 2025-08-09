@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1506765515384-028b60a970df'); /* Replace with your own */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 50px 20px;
+      min-height: 100vh;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #ffdd57;
+      color: #000;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    .back-button:hover {
+      background-color: #f5c518;
+      transform: scale(1.05);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 40px 30px;
+      backdrop-filter: blur(6px);
+      animation: fadeInContainer 1s ease forwards;
+      transform: translateY(30px);
+      opacity: 0;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.7rem;
+      margin-bottom: 40px;
+      color: #ffffff;
+      animation: slideDown 1s ease-out;
+    }
+
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: bold;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #ffdd57;
+      animation: slideIn 1.2s ease forwards;
+      transform: translateX(-20px);
+      opacity: 0;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #f1f1f1;
+      margin-bottom: 25px;
+      line-height: 1.7;
+      animation: fadeInText 1.5s ease forwards;
+      opacity: 0;
+    }
+
+    /* Animations */
+    @keyframes fadeInContainer {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideIn {
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes fadeInText {
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 30px 15px;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .back-button {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <a href="secondd3bots.html" class="back-button">← Back to Home</a>
+
+    <div class="container">
+      <h1>About Us</h1>
+
+      <div>
+        <div class="section-title">Who We Are</div>
+        <p>
+          We are a proudly South African brand based in Limpopo, Lephalale 0555— passionate about creating quality fashion that reflects individuality, confidence, and culture. Our journey started with the vision of blending modern trends with authentic local roots, bringing designs that speak to the bold, the brave, and the creative spirit.
+        </p>
+      </div>
+
+      <div>
+        <div class="section-title">Our Vision</div>
+        <p>
+          Our vision is to become a leading fashion and lifestyle brand in Africa — empowering communities through creativity and innovation. We aim to inspire the next generation to express themselves unapologetically and boldly through fashion.
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
